@@ -43,38 +43,6 @@ https://chimurengachronic.co.za/research_posts/panafest/
 
  
 
-Música Nigèria & Fela 
-
-https://open.spotify.com/playlist/7cbbqpPWXpq9EwYgjBwe6b?si=715a4307ad704078 
-
-https://open.spotify.com/playlist/4mW7kbccsWiUtOrM1KDSp2?si=e08f74e4b99d4f2f 
-
-https://open.spotify.com/playlist/6MBcwW5MTjceAlyHUizLvK?si=618d291c0fff461d 
-
-https://open.spotify.com/playlist/1mZ3pZMBGmXHewwjrjyvPX?si=759146f34658460d 
-
-https://www.mixcloud.com/sarahdjconga/commander-in-chief-stephen-osita-osadebe-his-nigerian-sound-makers-and-more/ 
-
-https://panafricanspacestation.org.za/pass-in-new-york-city-oct-2019/ 
-
-https://chimurengachronic.co.za/festac-77-pass-playlist/ 
-
-https://chimurengachronic.co.za/when-you-kill-us-we-rule/ 
-
- 
-
-Documentals 
-
-https://vimeo.com/332464311 
-
- 
-
-https://www.filmin.es/pelicula/finding-fela?origin=searcher&origin-type=primary 
-
-https://vimeo.com/276938652 
-
-https://www.youtube.com/watch?v=vwi0rEgURws 
-
 Música 
 
 https://open.spotify.com/playlist/1U8HSDxH8lXHQ38epJngtG?si=39e331327b994171 
