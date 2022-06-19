@@ -75,4 +75,41 @@ https://vimeo.com/276938652
 
 https://www.youtube.com/watch?v=vwi0rEgURws 
 
+Música 
+
+https://open.spotify.com/playlist/1U8HSDxH8lXHQ38epJngtG?si=39e331327b994171 
+
+https://open.spotify.com/playlist/6IpesCliTdKLKgSBVIRvao?si=0318910d25304b05 
+
+https://open.spotify.com/playlist/6ZNJJgOwOemixhYuKMhBsa?si=913e94b5d6a34c8f 
+
+https://open.spotify.com/playlist/2mHkx3Qhynzx6zxkbm1YyD?si=45f15e3ca80d4176 
+
+https://open.spotify.com/playlist/4dPzLYq5dXiz8JwIwv1MSs?si=51ca69e6160e45d3 
+
+ 
+
+Referències 
+
+https://www.dailymotion.com/video/xg3lw8 
+
+https://www.instagram.com/enfantdesbois/ 
+
+https://www.nyegenyege.com/collectives/ 
+
+https://www.youtube.com/watch?v=9KxPkxAywg0 
+
+https://es.fmmsines.pt/ 
+
+https://afronation.com/ 
+
+http://www.festival-au-desert.org/index.cfm?m=4 
+
+https://descubriendomarruecos.com/festivales-musicales/festival-musica-sacra-fez-2019/ 
+
+https://pressplaymusic.es/eventos/espectaculos/ 
+
+https://www.youtube.com/watch?v=RzT-NqqazDw 
+
+https://www.coolaccidents.com/news/what-is-afrobeats
  
